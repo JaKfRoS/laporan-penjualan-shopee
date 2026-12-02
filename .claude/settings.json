@@ -4,6 +4,12 @@
       "mcp__Supabase__*"
     ]
   },
+  "autoMode": {
+    "allow": [
+      "$defaults",
+      "mcp__Supabase__*"
+    ]
+  },
   "hooks": {
     "SessionStart": [
       {
